@@ -1,0 +1,24 @@
+from dataclasses import dataclass
+
+@dataclass
+class Stazione:
+    id: int
+    nome: str
+    localita: str
+    altitudine: int
+    binari: int
+    attiva: int
+
+    def __hash__(self):
+        return hash(self.id)
+
+    def __str__(self):
+        return f"[{self.id}] {self.nome} ({self.localita})"
+
+
+
+
+
+
+
+
